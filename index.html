@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Nata Slamet</title>
+    <title>Nata Slamet</title>
     <style>
         /* Gaya Tampilan (CSS) */
         body { 
@@ -40,6 +40,7 @@
             display: flex; 
             flex-direction: column; 
             gap: 15px; 
+            margin-bottom: 30px;
         }
         .link-btn { 
             display: block; 
@@ -53,15 +54,17 @@
             box-shadow: 0 4px 6px rgba(0,0,0,0.05); 
             transition: all 0.3s ease; 
             border: 1px solid #eaeaea; 
+            cursor: pointer;
         }
         .link-btn:hover { 
             transform: translateY(-3px); 
             box-shadow: 0 6px 12px rgba(0,0,0,0.1); 
             background: #fafafa; 
         }
+        h3 { color: #555; margin-bottom: 5px; }
         /* Footer kecil */
         .footer {
-            margin-top: 50px;
+            margin-top: 20px;
             font-size: 12px;
             color: #aaa;
         }
@@ -69,21 +72,37 @@
 </head>
 <body>
 
-    <!-- Ganti URL di dalam src="" dengan link foto lo -->
     <img src="https://raw.githubusercontent.com/Nataslamet/bio-link/refs/heads/main/FB_IMG_1781914631431.jpg" alt="Foto Profil" class="profile-img">
     
     <h1>Nata Slamet</h1>
     <p>Selamat datang di profil saya!</p>
     
     <div class="link-container">
-        <!-- Ganti tanda # dengan link tujuan lo -->
         <a href="https://instagram.com/naatt.taa" class="link-btn" target="_blank">📸 Instagram</a>
         <a href="https://wa.me/628991544516" class="link-btn" target="_blank">💬 WhatsApp</a>
+    </div>
+
+    <div class="link-container">
+        <h3>Akun VPN</h3>
+        <button class="link-btn" onclick="copyToClipboard('vless://76da6113-7868-4c0e-952c-215772ab35be@104.17.2.81:80?encryption=none&type=ws&host=1.keree.web.id&headerType=none&path=%2Fvless#hematnata')">
+            📋 Copy Hematnata
+        </button>
+        <button class="link-btn" onclick="copyToClipboard('vless://cd9a0b36-b89b-4142-8fe8-c17b24f38325@104.17.3.81:80?encryption=none&type=ws&host=sg2.natss.store&headerType=none&path=%2Fvless#wehrmacht')">
+            📋 Copy Wehrmacht
+        </button>
     </div>
 
     <div class="footer">
         © 2026 Nata Slamet
     </div>
+
+    <script>
+        function copyToClipboard(text) {
+            navigator.clipboard.writeText(text).then(() => {
+                alert("Akun berhasil disalin ke clipboard!");
+            });
+        }
+    </script>
 
 </body>
 </html>
